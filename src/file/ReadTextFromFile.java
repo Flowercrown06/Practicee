@@ -4,7 +4,9 @@ import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
 
+
 public class ReadTextFromFile {
+
     public String readFromFile(String fileName) {
         StringBuilder content = new StringBuilder();
 

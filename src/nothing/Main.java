@@ -14,5 +14,9 @@ public class Main {
         System.out.println(a == b);
         System.out.println(a.hashCode());
         System.out.println(b.hashCode());
+
+        //hashCode() is used for value-based hashing,
+        // mainly in collections (like HashMap, HashSet).
+        // It does not guarantee that two objects with the same hashCode are the same object
     }
 }
